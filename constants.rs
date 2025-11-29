@@ -1,0 +1,1 @@
+pub const WORD_COUNT: usize = 2048;
